@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css"
+    integrity="sha512-yHknP1/AwR+yx26cB1y0cjvQUMvEa2PFzt1c9LlS4pRQ5NOTZFWbhBig+X9G9eYW/8m0/4OXNx8pxJ6z57x0dw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css"
+    integrity="sha512-6lLUdeQ5uheMFbWm3CP271l14RsX1xtx+J5x2yeIDkkiBpeVTNhTqijME7GgRKKi6hCqovwCoBTlRBEC20M8Mg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body,
+    div,
+    span,
+    applet,
+    object,
+    iframe,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    blockquote,
+    pre,
+    a,
+    abbr,
+    acronym,
+    address,
+    big,
+    cite,
+    code,
+    del,
+    dfn,
+    em,
+    img,
+    ins,
+    kbd,
+    q,
+    s,
+    samp,
+    small,
+    strike,
+    strong,
+    sub,
+    sup,
+    tt,
+    var,
+    b,
+    u,
+    i,
+    center,
+    dl,
+    dt,
+    dd,
+    ol,
+    ul,
+    li,
+    fieldset,
+    form,
+    label,
+    legend,
+    table,
+    caption,
+    tbody,
+    tfoot,
+    thead,
+    tr,
+    th,
+    td,
+    article,
+    aside,
+    canvas,
+    details,
+    embed,
+    figure,
+    figcaption,
+    footer,
+    header,
+    hgroup,
+    menu,
+    nav,
+    output,
+    ruby,
+    section,
+    summary,
+    time,
+    mark,
+    audio,
+    video {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font: inherit;
+      font-size: 100%;
+      vertical-align: baseline;
+    }
+
+    html {
+      line-height: 1;
+    }
+
+    ol,
+    ul {
+      list-style: none;
+    }
+
+    table {
+      border-collapse: collapse;
+      border-spacing: 0;
+    }
+
+    p,
+    ul,
+    li {
+      line-height: 1.4;
+    }
+
+    .slick-dotted.slick-slider {
+      margin-bottom: 30px;
+    }
+
+    .slick-dots {
+      position: absolute;
+      bottom: -25px;
+      display: block;
+      width: 100%;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+      text-align: center;
+    }
+
+    .slick-dots li {
+      position: relative;
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      margin: 0 8px;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .slick-dots li button {
+      font-size: 0;
+      line-height: 0;
+      display: block;
+      width: 20px;
+      height: 20px;
+      padding: 8px;
+      cursor: pointer;
+      color: transparent;
+      border: 0;
+      outline: none;
+      background: transparent;
+    }
+
+    .slick-dots li button:hover,
+    .slick-dots li button:focus {
+      outline: none;
+    }
+
+    .slick-dots li button:hover:before,
+    .slick-dots li button:focus:before {
+      opacity: 1;
+    }
+
+    .slick-dots li button:before {
+      font-family: "slick";
+      font-size: 6px;
+      line-height: 20px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 20px;
+      height: 20px;
+      text-align: center;
+      opacity: 0.25;
+      color: #000;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .slick-dots li.slick-active button:before {
+      opacity: 0.75;
+      color: #000;
+    }
+
+    .btn {
+      -moz-box-sizing: border-box;
+      -webkit-box-sizing: border-box;
+      box-sizing: border-box;
+      -webkit-transition: all 0.5s ease;
+      -moz-transition: all 0.5s ease;
+      -ms-transition: all 0.5s ease;
+      transition: all 0.5s ease;
+      -webkit-border-radius: 20px;
+      -moz-border-radius: 20px;
+      border-radius: 20px;
+      font-size: 16px;
+      font-size: 1rem;
+      font-family: "Roboto", sans-serif;
+      font-weight: 500;
+      color: #fff;
+      text-align: center;
+      width: auto;
+      height: 40px;
+      position: relative;
+      display: inline-block;
+      padding: 11px 20px;
+      background-color: transparent;
+      border: #da291c 1px solid;
+      cursor: pointer;
+    }
+
+    .btn.btnPrimario {
+      color: #fff;
+      background-color: #da291c;
+    }
+
+    /* Base  */
+    @font-face {
+      font-family: "AMX-Regular";
+      src: url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.eot?") format("eot"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.woff2") format("woff2"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.woff") format("woff"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.ttf") format("truetype"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.svg#AMX-Regular") format("svg");
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "AMX-Medium";
+      src: url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.eot?") format("eot"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.woff2") format("woff2"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.woff") format("woff"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.ttf") format("truetype"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.svg#AMX-Medium") format("svg");
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "AMX-Bold";
+      src: url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.eot?") format("eot"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.woff2") format("woff2"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.woff") format("woff"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.ttf") format("truetype"),
+        url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.svg#AMX-Bold") format("svg");
+      font-display: swap;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .btn.btnGrisRojo {
+      color: #da291c;
+      background-color: #fff;
+      border-color: #fff;
+    }
+
+    .btn.btnGrisRojo:hover {
+      color: #fff;
+      background-color: #b52217;
+      border-color: #b52217;
+    }
+
+    h1.hCenter,
+    .h1.hCenter,
+    h2.hCenter,
+    .h2.hCenter,
+    h3.hCenter,
+    .h3.hCenter,
+    h4.hCenter,
+    .h4.hCenter,
+    h5.hCenter,
+    .h5.hCenter,
+    h6.hCenter,
+    .h6.hCenter {
+      text-align: center;
+    }
+
+    h2,
+    .h2 {
+      font-size: 24px;
+      font-size: 1.5rem;
+    }
+
+    @media only screen and (min-width: 640px) {
+
+      h2,
+      .h2 {
+        font-size: 36px;
+        font-size: 2.25rem;
+      }
+    }
+
+    h1,
+    .h1,
+    h2,
+    .h2,
+    h3,
+    .h3,
+    h4,
+    .h4 {
+      font-family: "AMX", "Roboto", sans-serif;
+    }
+
+    section {
+      padding: 32px 0;
+      background-color: #fff;
+    }
+
+    @media only screen and (min-width: 640px) {
+      section {
+        padding: 40px 0;
+      }
+    }
+
+    body {
+      font-family: "Roboto", sans-serif;
+      color: #3c3c3c;
+    }
+
+    .container {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    @media only screen and (min-width: 1500px) {
+      .container {
+        max-width: 1440px;
+      }
+    }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://www.claro.com.pe/portal/pe/recursos_tema_evo/js/slick/slick.min.js?V1"></script>
+  <script src="https://www.claro.com.pe/portal/pe/recursos_portlets/PE_CPPFEPnesPrecios/owl.carousel.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="main">
+    <section class="hero">
+      <div class="fondo">
+        <picture>
+          <img src="assets/fondo-desktop.png" alt="Full Claro">
+        </picture>
+      </div>
+      <div class="container">
+        <h1>Todo junto te da más full claro</h1>
+      </div>
+    </section>
+    <section class="simulador">
+      <div class="container">
+        <div class="content">
+          <h2>Descubre cuanto puedes ahorrar convirtiéndote en <span>Full</span> <b>Claro</b></h2>
+          <div class="cards">
+            <div class="card">
+              <p>¿Tienes <span>internet</span> Claro en casa?</p>
+              <div class="checkRadio">
+                <label class="div" for="card1_si">
+                  <input type="radio" name="tienes internet claro" id="card1_si">
+                  Sí
+                </label>
+                <label class="div" for="card1_no">
+                  <input type="radio" name="tienes internet claro" id="card1_no">
+                  No
+                </label>
+              </div>
+            </div>
+            <div class="card">
+              <p>¿Tienes <span>linea móvil postpago</span> Claro?</p>
+              <div class="checkRadio">
+                <label class="div" for="card2_si">
+                  <input type="radio" name="tienes linea movil" id="card2_si">
+                  Sí
+                </label>
+                <label class="div" for="card2_no">
+                  <input type="radio" name="tienes linea movil" id="card2_no">
+                  No
+                </label>
+              </div>
+            </div>
+          </div>
+          <button>Ver mis beneficios</button>
+          <img src="assets/icon_laptop.png" alt="Full claro" class="laptop">
+          <img src="assets/icon_celular.png" alt="Full claro" class="celular">
+        </div>
+      </div>
+      <div class="modales">
+        <div class="container">
+          <div class="modal1">
+            <button class="close">
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="18" r="18" fill="white" />
+                <path
+                  d="M14.4539 17.4391L10.0362 13.1085L12.9826 10.1466L17.4004 14.4773L21.8544 10L25 13.0836L20.5461 17.5609L24.9638 21.8915L22.0174 24.8534L17.5996 20.5227L13.1456 25L10 21.9164L14.4539 17.4391Z"
+                  fill="#C2C2C2" />
+              </svg>
+            </button>
+            <img src="assets/cabeceramodal1.png" alt="" class="cabecera">
+            <div class="cotent">
+              <span>Porta tu línea móvil con hasta:</span>
+              <img src="assets/icon_ofertamodal.png" alt="" class="oferta">
+              <ul>
+                <li>Hasta 50% más gigas en tu plan postpago</li>
+                <li>S/400 de descuento: Acceso exclusivo a equipos con precio especial Full Claro</li>
+                <li>Aumentamos tu plan de internet fijo hasta 1000 Mbps</li>
+                <li>Sin costo adicional</li>
+              </ul>
+              <a href="#">Quiero ser Full Claro</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="beneficios">
+      <div class="container">
+        <h2>Beneficios <img src="assets/icon_fullclaro.svg" alt="fullclaro"> exclusivos para ti. ¡Sin pagar más!</h2>
+        <div class="contentCards">
+          <div class="card">
+            <img src="assets/beneficio1.png" alt="" class="fondo">
+            <div class="info">
+              <img src="assets/icon_fullclarovelocidad.svg" alt="">
+              <p>Aumentamos tu velocidad hasta 1000 Mbps en tu internet fijo</p>
+              <span>Gran velocidad para tus series, conecta más dispositivos a la vez.</span>
+            </div>
+          </div>
+          <div class="card">
+            <img src="assets/beneficio2.png" alt="" class="fondo">
+            <div class="info">
+              <img src="assets/icon_fullclarodescuentos.svg" alt="">
+              <p>S/400 de descuento en equipos: Acceso exclusivo a precio especial Full Claro.</p>
+              <span>¡Cada vez que renueves!</span>
+            </div>
+          </div>
+          <div class="card">
+            <img src="assets/beneficio3.png" alt="" class="fondo">
+            <div class="info">
+              <img src="assets/icon_fullclarogigas.svg" alt="">
+              <p>Hasta 50% más gigas en tu celular todos los meses.</p>
+              <span>Para que sigas conectado a todo lo que te gusta y hasta en 5 líneas a tu nombre.</span>
+            </div>
+          </div>
+          <div class="card">
+            <img src="assets/beneficio4.png" alt="" class="fondo">
+            <div class="info">
+              <img src="assets/icon_fullclaromusica.svg" alt="">
+              <p>Claro música Premium Gratis</p>
+              <span>Disfruta tu música favorita sin cortes desde el gym hasta tus momentos de relax.</span>
+              <a href="">Conoce más aquí</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="loBueno">
+      <div class="container">
+        <div class="title">
+          <h2>Lo bueno de ser <img src="assets/icon_fullclaro.svg" alt="fullclaro"> empieza aquí</h2>
+          <p>Aprovecha los descuentos exclusivos con estos beneficios ya incluidos en tu plan y que no consume tus
+            datos.</p>
+        </div>
+        <div class="contentCards2">
+          <div class="card">
+            <img src="assets/cabecera1.png" alt="portabilidad con descuento" class="cabecera">
+            <div class="info">
+              <p><b>Si tienes Plan Hogar</b> y no tienes Plan Postpago, porta tu línea móvil hasta con</p>
+              <img src="assets/oferta1.png" alt="oferta" class="oferta">
+            </div>
+            <div class="lista">
+              <ul>
+                <li>
+                  Hasta 50% más gigas en tu plan postpago
+                </li>
+                <li>
+                  S/400 de descuento: Acceso exclusivo a equipos con precio especial Full Claro
+                </li>
+                <li>
+                  Aumentamos tu plan de internet fijo hasta 1000 Mbps
+                </li>
+                <li>
+                  Sin costo adicional
+                </li>
+              </ul>
+            </div>
+            <a href="">Quiero ser Full Claro</a>
+          </div>
+          <div class="card">
+            <img src="assets/cabecera2.png" alt="internet hogar con descuento" class="cabecera">
+            <div class="info">
+              <p><b>Si tienes Plan Postpago</b> y no tienes Plan Hogar, contrata internet para tu casa y llévate</p>
+              <img src="assets/oferta2.png" alt="oferta" class="oferta">
+            </div>
+            <div class="lista">
+              <ul>
+                <li>
+                  Aumentamos tu plan de internet fijo hasta 1000Mbps
+                </li>
+                <li>
+                  S/400 de descuento: Acceso exclusivo a equipos con precio especial Full Claro
+                </li>
+                <li>
+                  50% más gigas en tu celu
+                </li>
+              </ul>
+            </div>
+            <a href="">Quiero ser Full Claro</a>
+          </div>
+          <div class="card">
+            <img src="assets/cabecera3.png" alt=" Full claro hogar" class="cabecera">
+            <div class="info">
+              <p>Si tienes <b>Plan Hogar y Plan Postpago</b> ya eres <img src="assets/icon_fullclarorojo.svg" alt="">
+              </p>
+            </div>
+            <div class="lista">
+              <span>Disfruta de estos beneficios:</span>
+              <ul>
+                <li>
+                  S/400 de descuento: Acceso exclusivo a equipos con precio especial Full Claro
+                </li>
+                <li>
+                  Aumentamos tu plan de internet fijo hasta 1000 Mbps
+                </li>
+                <li>
+                  Hasta 50% más gigas en tu celu​
+                </li>
+                <li>
+                  Claro música Premium incluido​
+                </li>
+              </ul>
+            </div>
+            <a href="">Quiero ser Full Claro</a>
+          </div>
+          <div class="card">
+            <img src="assets/cabecera4.png" alt="internet con descuento" class="cabecera">
+            <div class="info">
+              <p><b>Si aún no tienes tus servicios Claro.</b> Contrata internet para tu casa, porta tu línea móvil y
+                llévate</p>
+              <img src="assets/oferta4.png" alt="oferta" class="oferta">
+            </div>
+            <div class="lista">
+              <ul>
+                <li>
+                  S/400 de descuento: Acceso exclusivo a equipos con precio especial Full Claro
+                </li>
+                <li>
+                  Aumentamos tu plan de internet fijo hasta 1000 Mbps
+                </li>
+                <li>
+                  Hasta 50% más gigas en tu celu ​
+                </li>
+                <li>
+                  Más beneficios exclusivos sin pagar más
+                </li>
+              </ul>
+            </div>
+            <a href="">Quiero ser Full Claro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="experiencia">
+      <div class="container">
+        <h2>Cuando juntas tus servicios, pasan cosas buenas</h2>
+        <img src="assets/personaje-fullclaro.png" alt="Experiencias full claro" class="full">
+        <div class="content">
+          <p class="title">Vive experiencias a Fuuull <img src="assets/icon_fullclaroequipos.svg" alt=""></p>
+          <div class="contentCards3">
+            <div class="card">
+              <div class="part1">
+                <img src="assets/experiencia1.png" alt="">
+              </div>
+              <div class="part2">
+                <h3>Sorteo Claro Club y LATAM Pass Club Miles</h3>
+                <span>Hasta el 17/05/26</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="part1">
+                <img src="assets/experiencia2.png" alt="">
+              </div>
+              <div class="part2">
+                <h3>Preventa exclusiva Samsung OPPO A80</h3>
+                <span>Sé el primero en tenerlo</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="part1">
+                <img src="assets/experiencia3.png" alt="">
+              </div>
+              <div class="part2">
+                <h3>Preventa exclusiva Samsung OPPO A80</h3>
+                <span>Sé el primero en tenerlo</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="part1">
+                <img src="assets/experiencia1.png" alt="">
+              </div>
+              <div class="part2">
+                <h3>Sorteo Claro Club y LATAM Pass Club Miles</h3>
+                <span>Hasta el 17/05/26</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="part1">
+                <img src="assets/experiencia2.png" alt="">
+              </div>
+              <div class="part2">
+                <h3>Preventa exclusiva Samsung OPPO A80</h3>
+                <span>Sé el primero en tenerlo</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="part1">
+                <img src="assets/experiencia3.png" alt="">
+              </div>
+              <div class="part2">
+                <h3>Preventa exclusiva Samsung OPPO A80</h3>
+                <span>Sé el primero en tenerlo</span>
+              </div>
+            </div>
+          </div>
+          <a href="#">Ver todos <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"
+              fill="none">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M15 7.99951C15 4.13355 11.866 0.999512 8 0.999512C4.134 0.999512 1 4.13355 1 7.99951C1 11.8655 4.13401 14.9995 8 14.9995C11.866 14.9995 15 11.8655 15 7.99951Z"
+                stroke="white" stroke-width="1.71429" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M8 10.7998L10.8 7.9998L8 5.1998" stroke="white" stroke-width="1.71429" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M5.19922 7.99961L10.7992 7.99961" stroke="white" stroke-width="1.71429" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="masBeneficios">
+      <div class="container">
+        <div class="title">
+          <h2>Más beneficios para vivir a Fuuull</h2>
+        </div>
+        <div class="contentCards4">
+          <div class="card"></div>
+          <div class="card claroClub">
+            <div class="fondo">
+              <img src="assets/card1-fondo.png" alt="" class="fondo">
+            </div>
+            <img src="assets/logo_claroclub.png" alt="" class="logo">
+            <p><b>Descuentos</b> en cine restaurantes y más</p>
+            <img src="assets/decoracion1.png" alt="" class="decoracion">
+            <a href="https://www.claro.com.pe/personas/beneficios/claro-club/">Conoce más</a>
+          </div>
+          <div class="card latamPass">
+            <div class="fondo">
+              <img src="assets/card2-fondo.png" alt="" class="fondo">
+            </div>
+            <img src="assets/logo_latampass.png" alt="" class="logo">
+            <p>Acumula <b>Millas LATAM Pass</b> para tu siguiente viaje</p>
+            <a href="https://www.claro.com.pe/personas/beneficios/claro-club/millas-latam-pass/">Conoce más</a>
+          </div>
+          <div class="card whatsapp">
+            <img src="assets/logo_whatsapp.png" alt="" class="logo">
+            <h3><span>WhatsApp</span><br>Viajero Ilimitado</h3>
+            <p>Sigue conectado hasta en <b>35 países</b></p>
+            <img src="assets/decoracion2.png" alt="" class="decoracion">
+            <a href="https://www.claro.com.pe/personas/beneficios/claro-club/">Conoce más</a>
+          </div>
+          <div class="card claroPuntos">
+            <div class="fondo">
+              <img src="assets/card4-fondo.png" alt="" class="fondo">
+            </div>
+            <p>Acumula y canjea
+              tus <b>Claro puntos</b> en descuentos para renovar tu equipo</p>
+            <a href="https://www.claro.com.pe/personas/beneficios/claro-club/canje-claro-puntos/">Conoce más</a>
+          </div>
+          <div class="card claroVideo">
+            <img src="assets/logo_clarovideo.png" alt="" class="logo">
+            <p>Disfruta series y películas <b>gratis</b></p>
+            <img src="assets/decoracion3.png" alt="" class="decoracion">
+            <a href="https://www.claro.com.pe/personas/app/claro-video/">Conoce más</a>
+          </div>
+          <div class="card universal">
+            <div class="fondo">
+              <img src="assets/card5-fondo.png" alt="" class="fondo">
+            </div>
+            <p><b>Incluido</b> a través de Claro video</p>
+            <a href="https://www.claro.com.pe/personas/app/claro-video/">Conoce más</a>
+          </div>
+          <div class="card claroDrive">
+            <div class="fondo">
+              <img src="assets/card6-fondo.png" alt="" class="fondo">
+            </div>
+            <img src="assets/logo_clarodrive.png" alt="" class="logo">
+            <p><b>25 GB incluidos </b>para almacenar tus archivos</p>
+            <a href="https://www.claro.com.pe/personas/app/claro-drive/">Conoce más</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fullClaro">
+      <div class="container">
+        <h2>Ser <img src="assets/icon_fullclaro.svg" alt=""> es más fácil de lo que imaginas</h2>
+        <div class="contentCards4">
+          <div class="card one">
+            <p>Contrata un plan <b>Claro Hogar</b></p>
+            <span>Desde 1 play <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
+                fill="none">
+                <circle cx="10.9605" cy="10.9605" r="10.9605" fill="#FF0000" />
+                <path
+                  d="M12.0949 4.46289L11.8155 12.913H9.59823L9.30142 4.46289H12.0949ZM9.10938 15.27C9.10938 14.8161 9.24323 14.4611 9.51093 14.205C9.77864 13.9489 10.1802 13.8209 10.7156 13.8209C11.2394 13.8209 11.6351 13.9489 11.9028 14.205C12.1705 14.4611 12.3044 14.8161 12.3044 15.27C12.3044 15.7239 12.1705 16.0789 11.9028 16.335C11.6351 16.5911 11.2394 16.7191 10.7156 16.7191C10.1802 16.7191 9.77864 16.5911 9.51093 16.335C9.24323 16.0789 9.10938 15.7239 9.10938 15.27Z"
+                  fill="white" />
+              </svg></span>
+          </div>
+          <svg class="mas" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+            <circle cx="31.9651" cy="31.9651" r="31.9651" fill="white" />
+            <path
+              d="M27.9762 35.7422H16.7695V28.1879H27.9762V16.7686H35.9559V28.1879H47.1625V35.7422H35.9559V47.1616H27.9762V35.7422Z"
+              fill="#FF0000" />
+          </svg>
+          <div class="card two">
+            <p>Contrata un plan <b>Postpago Max</b></p>
+            <span>Desde S/ 29.90 al mes <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                viewBox="0 0 22 22" fill="none">
+                <circle cx="10.9605" cy="10.9605" r="10.9605" fill="white" />
+                <path
+                  d="M12.0949 4.46289L11.8155 12.913H9.59823L9.30142 4.46289H12.0949ZM9.10938 15.27C9.10938 14.8161 9.24323 14.4611 9.51093 14.205C9.77864 13.9489 10.1802 13.8209 10.7156 13.8209C11.2394 13.8209 11.6351 13.9489 11.9028 14.205C12.1705 14.4611 12.3044 14.8161 12.3044 15.27C12.3044 15.7239 12.1705 16.0789 11.9028 16.335C11.6351 16.5911 11.2394 16.7191 10.7156 16.7191C10.1802 16.7191 9.77864 16.5911 9.51093 16.335C9.24323 16.0789 9.10938 15.7239 9.10938 15.27Z"
+                  fill="#FF0000" />
+              </svg></span>
+          </div>
+        </div>
+        <a href="" class="btn1">Quiero ser Full Claro</a>
+        <div class="contentDiv">
+          <img src="assets/logo_full.svg" alt="" class="full">
+          <div class="contentBanner">
+            <img src="assets/persona.png" alt="" class="persona">
+            <img src="assets/icon_unetegratis.svg" alt="" class="unete">
+            <div class="content">
+              <h2>¿Aún no eres <img src="assets/icon_fullclarorojo.svg" alt=""> ?</h2>
+              <a href="#" class="btn2">¡Lo quiero!</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <section class="contetnVideoFull">
+    <div class="container">
+      <h2>¡No esperes más! Conviértete en <img src="assets/icon_fullclarorojo.svg" alt=""></h2>
+    </div>
+  </section>
+  <script src="main.js"></script>
+</body>
+
+</html>

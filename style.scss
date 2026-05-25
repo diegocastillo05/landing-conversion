@@ -1,0 +1,960 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "AMX";
+  src:
+    url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.eot?")
+      format("eot"),
+    url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.woff2")
+      format("woff2"),
+    url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.woff")
+      format("woff"),
+    url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.ttf")
+      format("truetype"),
+    url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.svg#AMX")
+      format("svg");
+}
+@font-face {
+  font-family: "AMX Regular";
+  src:
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.eot?")
+      format("eot"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.woff2")
+      format("woff2"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.woff")
+      format("woff"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.ttf")
+      format("truetype"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.svg#AMX-Regular")
+      format("svg");
+  font-display: swap;
+}
+@font-face {
+  font-family: "AMX Medium";
+  src:
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.eot?")
+      format("eot"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.woff2")
+      format("woff2"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.woff")
+      format("woff"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.ttf")
+      format("truetype"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.svg#AMX-Medium")
+      format("svg");
+  font-display: swap;
+}
+@font-face {
+  font-family: "AMX";
+  src:
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.eot?")
+      format("eot"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.woff2")
+      format("woff2"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.woff")
+      format("woff"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.ttf")
+      format("truetype"),
+    url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.svg#AMX-Bold")
+      format("svg");
+  font-display: swap;
+}
+@font-face {
+  font-family: "AMX Black";
+  src: url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Black.ttf")
+    format("truetype");
+  font-display: swap;
+}
+
+* {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+#loom-companion-mv3 {
+  display: none;
+}
+
+.container {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media only screen and (min-width: 1500px) {
+  .container {
+    max-width: 1440px;
+  }
+}
+
+section {
+  padding: 50px 0;
+}
+
+body.scrollhidden {
+  overflow: hidden;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    background-color: #888888;
+    mix-blend-mode: multiply;
+  }
+}
+
+body {
+  background: linear-gradient(180deg, #fff0c2 50%, #ffe493 100%);
+}
+.main {
+  border-radius: 0 0 100px 100px;
+  background: var(--1, linear-gradient(180deg, #f00 0%, #690000 125.85%));
+}
+section {
+  background-color: transparent;
+}
+section.hero {
+  height: 738px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 0 100px 100px;
+  .fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    img {
+      width: 100%;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      min-height: 100%;
+      min-width: 100%;
+      object-fit: cover;
+    }
+  }
+  .container {
+    h1 {
+      display: none;
+    }
+  }
+}
+
+section.simulador {
+  padding: 76px 0 100px 0;
+  .content {
+    border-radius: 51px;
+    background: #fff;
+    padding: 50px 50px 60px 50px;
+    position: relative;
+    max-width: 1300px;
+    margin: 0 auto;
+    h2 {
+      color: #333;
+      text-align: center;
+      font-family: "AMX Regular";
+      font-size: 28px;
+      font-weight: 400;
+      line-height: 117%;
+      span {
+        color: #f00;
+        font-family: AMX;
+        font-size: 28px;
+        font-weight: 800;
+      }
+      b {
+        font-family: "AMX Regular";
+        color: #f00;
+      }
+    }
+    .cards {
+      display: flex;
+      align-items: start;
+      gap: 24px;
+      margin-top: 26px;
+      justify-content: center;
+      .card {
+        border-radius: 25px;
+        background: var(--Gray-6, #f2f2f2);
+        max-width: 488px;
+        width: 100%;
+        padding: 30px 40px;
+        p {
+          color: #000;
+          text-align: center;
+          font-family: "AMX Medium";
+          font-size: 25px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+          span {
+            color: #f00;
+            font-family: AMX;
+            font-size: 25px;
+            font-weight: 700;
+          }
+        }
+        .checkRadio {
+          display: flex;
+          gap: 22px;
+          align-items: center;
+          margin-top: 20px;
+          justify-content: center;
+          .div {
+            display: flex;
+            gap: 15px;
+            border-radius: 35px;
+            border: 1px solid #5f6368;
+            box-shadow: 0 0 20.185px 0 rgba(210, 210, 210, 0.5);
+            max-width: 134px;
+            height: 40px;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+    button {
+      border-radius: 80px;
+      background: linear-gradient(272deg, #7c7c7c 0%, #91979e 100%);
+      box-shadow:
+        0 3.417px 10.252px 0 rgba(64, 64, 64, 0.5),
+        3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset,
+        0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+      border: none;
+      color: #fff;
+      text-align: center;
+      font-family: AMX;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      display: block;
+      width: fit-content;
+      margin: 0 auto;
+      margin-top: 45px;
+      padding: 12px 40px;
+      &.active {
+        background: linear-gradient(272deg, #b52217 0%, #da291c 100%);
+        box-shadow:
+          0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5),
+          3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset,
+          0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+      }
+    }
+    .laptop {
+      position: absolute;
+      width: 280px;
+      bottom: 12px;
+      left: -186px;
+    }
+    .celular {
+      position: absolute;
+      width: 213px;
+      bottom: -83px;
+      right: -143px;
+    }
+  }
+}
+
+section.beneficios {
+  h2 {
+    color: #fff;
+    text-align: center;
+    font-family: AMX;
+    font-size: 44px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    img {
+      display: inline-block;
+    }
+  }
+  .contentCards {
+    margin-top: 60px;
+    .card {
+      border-radius: 33px;
+      overflow: hidden;
+      position: relative;
+      padding: 19px 19px 25px 19px;
+      height: 490px;
+      margin: 0 11px;
+      display: flex;
+      align-items: end;
+      img.fondo {
+        width: 100%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        min-height: 100%;
+        min-width: 100%;
+        object-fit: cover;
+      }
+      .info {
+        border-radius: 33px;
+        background: #fff0c2;
+        position: relative;
+        z-index: 2;
+        padding: 80px 30px 25px 30px;
+        min-height: 261px;
+        img {
+          position: absolute;
+          top: -70px;
+          left: 50%;
+          transform: translateX(-50%);
+          filter: drop-shadow(-8px 4px 16.9px rgba(0, 0, 0, 0.25));
+        }
+        p {
+          color: #000;
+          font-family: AMX;
+          font-size: 22px;
+          font-weight: 700;
+          line-height: normal;
+        }
+        span {
+          display: block;
+          color: #000;
+          font-family: "AMX Medium";
+          font-size: 17px;
+          font-weight: 500;
+          line-height: normal;
+          margin-top: 5px;
+        }
+      }
+      a {
+        border-radius: 80px;
+        background: linear-gradient(272deg, #b52217 0%, #da291c 100%);
+        box-shadow:
+          0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5),
+          3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset,
+          0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+        padding: 12px 40px;
+        border: none;
+        color: #fff;
+        text-align: center;
+        font-family: AMX;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
+        margin-top: 15px;
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+section.loBueno {
+  h2 {
+    color: #fff;
+    text-align: center;
+    font-family: AMX;
+    font-size: 44px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    img {
+      display: inline-block;
+    }
+  }
+  .title {
+    p {
+      margin-top: 20px;
+      color: #fff;
+      text-align: center;
+      font-family: AMX;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+    }
+  }
+  .contentCards2 {
+    margin-top: 15px;
+    .card {
+      margin: 0 26px;
+      position: relative;
+      height: auto;
+      padding-bottom: 58px;
+      img {
+        width: 100%;
+      }
+      .info {
+        border-radius: 30px;
+        background: #fff;
+        padding: 28px 35px;
+        min-height: 176px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        p {
+          color: #333;
+          font-family: AMX;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: normal;
+          text-align: center;
+          margin-bottom: 15px;
+          b {
+            color: #f00;
+          }
+          img {
+            display: inline-block;
+            width: auto;
+          }
+        }
+        img.oferta {
+          width: 80%;
+          margin: 0 auto;
+        }
+      }
+      .lista {
+        margin-top: 30px;
+        padding: 0 30px;
+        span {
+          color: #fff;
+          font-family: AMX;
+          font-size: 13px;
+          font-weight: 500;
+          line-height: normal;
+          display: block;
+          margin-bottom: 12px;
+        }
+        li {
+          color: #fff;
+          font-family: "AMX Medium";
+          font-size: 15px;
+          font-weight: 500;
+          line-height: normal;
+          padding: 14px 0;
+          border-bottom: 1px solid #d9d9d9;
+          padding-left: 16px;
+          position: relative;
+          &::before {
+            content: "";
+            background: url(assets/check.svg) no-repeat;
+            background-size: 100%;
+            background-repeat: no-repeat;
+            width: 12px;
+            height: 11px;
+            position: absolute;
+            left: 0;
+            top: 17px;
+          }
+          &:first-child {
+            padding-top: 0;
+            &::before {
+              top: 2px;
+            }
+          }
+        }
+      }
+      a {
+        color: #f00;
+        text-align: center;
+        font-family: AMX;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        border-radius: 80px;
+        border: 1px solid #e4e4e4;
+        background: #fff;
+        padding: 10px 36px;
+        display: block;
+        width: fit-content;
+        text-decoration: none;
+        position: absolute;
+        bottom: 0px;
+        left: 50%;
+        transform: translateX(-50%);
+        white-space: nowrap;
+      }
+      &:nth-child(3) {
+        .info {
+          p {
+            font-size: 24px;
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+    .slick-track {
+      display: flex;
+    }
+  }
+}
+
+section.experiencia {
+  padding-bottom: 10px;
+  h2 {
+    color: #fff;
+    text-align: center;
+    font-family: AMX;
+    font-size: 44px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    position: relative;
+    z-index: 2;
+  }
+  img.full {
+    display: flex;
+    margin: 0 auto;
+    position: relative;
+    top: -41px;
+  }
+  .content {
+    border-radius: 40px;
+    background: #f00;
+    padding: 40px;
+    position: relative;
+    top: -41px;
+    p.title {
+      color: #fff;
+      font-family: AMX;
+      font-size: 35px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      text-align: center;
+      img {
+        display: inline-block;
+        position: relative;
+        top: 7px;
+      }
+    }
+    .contentCards3 {
+      margin-top: 30px;
+      padding-bottom: 43px;
+      .card {
+        border-radius: 24px;
+        background: #fff;
+        box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.3) inset;
+        padding: 12px;
+        display: flex;
+        gap: 8px;
+        margin: 0 10px;
+        .part1 {
+          border-radius: 12px;
+          overflow: hidden;
+          position: relative;
+          width: 192px;
+          height: 173px;
+          flex-shrink: 0;
+          img {
+            width: 100%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            min-height: 100%;
+            min-width: 100%;
+            object-fit: cover;
+          }
+        }
+        .part2 {
+          padding: 0 12px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          h3 {
+            color: #000;
+            font-family: AMX;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+          }
+          span {
+            display: block;
+            color: #000;
+            font-family: "AMX Regular";
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            margin-top: 7px;
+          }
+        }
+      }
+      .slick-dots {
+        bottom: 0;
+        li {
+          display: inline-block;
+          width: 12px;
+          height: 12px;
+          border-radius: 50%;
+          overflow: hidden;
+          margin: 0 6px;
+          button {
+            width: 100%;
+            height: 100%;
+            background-color: #830202;
+            &::before {
+              content: none;
+            }
+          }
+          &.slick-active {
+            button {
+              background-color: #fff;
+            }
+          }
+        }
+      }
+    }
+    a {
+      color: #fff;
+      font-family: Roboto;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: normal;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      margin: 0 auto;
+      display: block;
+      width: fit-content;
+      gap: 10px;
+    }
+  }
+}
+
+section.masBeneficios {
+  .container {
+    max-width: 1438px;
+    position: relative;
+  }
+  .title {
+    height: 275px;
+    position: absolute;
+    top: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    left: 0;
+    padding: 0 20px;
+    align-items: center;
+    h2 {
+      color: #fff;
+      font-family: AMX;
+      font-size: 45px;
+      font-style: normal;
+      font-weight: 800;
+      line-height: 112%;
+      max-width: 85%;
+    }
+  }
+  .contentCards4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 26px;
+    row-gap: 29px;
+    .card {
+      position: relative;
+      height: 275px;
+      padding: 35px;
+      border-radius: 30px;
+      .logo {
+        position: relative;
+        z-index: 2;
+        margin-bottom: 30px;
+      }
+      .fondo {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        border-radius: 30px;
+        img {
+          width: 100%;
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          min-height: 100%;
+          min-width: 100%;
+          object-fit: cover;
+        }
+      }
+      p {
+        position: relative;
+        z-index: 2;
+        color: #000;
+        font-family: "AMX Regular";
+        font-size: 22px;
+        font-weight: 400;
+        line-height: 25px;
+        max-width: 73%;
+        b {
+          font-family: AMX;
+        }
+      }
+      a {
+        position: relative;
+        z-index: 2;
+        display: inline-block;
+        margin-top: 20px;
+        border-radius: 80px;
+        background: linear-gradient(272deg, #b52217 0%, #da291c 100%);
+        color: #fff;
+        text-align: center;
+        font-family: AMX;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: normal;
+        padding: 10px 28px;
+        text-decoration: none;
+      }
+      .decoracion {
+        position: absolute;
+        z-index: 2;
+        bottom: -1px;
+        right: -23px;
+      }
+      &.whatsapp {
+        background-color: #fff0c2;
+        h3 {
+          position: relative;
+          text-align: end;
+          z-index: 2;
+          color: #000;
+          font-family: AMX;
+          font-size: 28px;
+          font-weight: 700;
+          line-height: normal;
+          padding-top: 5px;
+          margin-bottom: 20px;
+          span {
+            color: #02a241;
+            font-size: 35px;
+          }
+        }
+        .logo {
+          position: absolute;
+          top: -10px;
+          left: 23px;
+          z-index: 2;
+        }
+        .decoracion {
+          bottom: 18px;
+          right: 24px;
+        }
+      }
+      &.claroVideo {
+        background-color: #fff0c2;
+        .decoracion {
+          bottom: 26px;
+          right: 32px;
+        }
+      }
+      &.universal {
+        p {
+          padding-top: 90px;
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+
+section.fullClaro {
+  h2 {
+    color: #fff;
+    text-align: center;
+    font-family: AMX;
+    font-size: 44px;
+    font-weight: 800;
+    line-height: normal;
+    img {
+      display: inline-block;
+    }
+  }
+  .contentCards4 {
+    max-width: 1013px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 70px;
+    margin-bottom: 50px;
+    display: flex;
+    gap: 11px;
+    position: relative;
+    svg.mas {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+    }
+    .card {
+      padding: 60px 85px 30px 85px;
+      position: relative;
+      border-radius: 30px;
+      width: 50%;
+      p {
+        color: #f00;
+        text-align: center;
+        font-family: "AMX Regular";
+        font-size: 35px;
+        font-weight: 400;
+        line-height: normal;
+        padding-bottom: 20px;
+        border-bottom: 1.12px solid #f00;
+        b {
+          font-family: AMX;
+          font-weight: 800;
+          font-style: italic;
+        }
+      }
+      span {
+        margin-top: 12px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: center;
+        font-family: "AMX Medium";
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+      }
+      &.one {
+        background-color: #fff0c2;
+      }
+      &.two {
+        background-color: #f00;
+        p {
+          border-bottom: 1.12px solid #fff;
+          color: #fff;
+        }
+        span {
+          color: #fff;
+        }
+      }
+    }
+  }
+  a.btn1 {
+    padding: 12px 40px;
+    border-radius: 80px;
+    border: 1px solid #fff;
+    color: #fff;
+    text-align: center;
+    font-family: AMX;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration: none;
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+  }
+  .contentDiv {
+    max-width: 1087px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .full {
+    position: absolute;
+    right: 0;
+    bottom: 166px;
+  }
+  .contentBanner {
+    border-radius: 40px;
+    background: #fff;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.25);
+    margin-top: 264px;
+    padding: 55px 70px;
+    display: flex;
+    justify-content: end;
+    position: relative;
+    .content {
+      width: fit-content;
+    }
+    .persona {
+      position: absolute;
+      left: -123px;
+      bottom: 0px;
+    }
+    .unete {
+      position: absolute;
+      top: -74px;
+      right: -60px;
+    }
+    h2 {
+      color: #000;
+      font-family: AMX;
+      font-size: 44px;
+      font-style: normal;
+      font-weight: 800;
+      line-height: normal;
+      text-align: start;
+      img {
+        display: inline-block;
+        width: 190px;
+        position: relative;
+        top: 7px;
+      }
+    }
+    a.btn2 {
+      margin-top: 20px;
+      padding: 12px 40px;
+      border-radius: 40px;
+      background: linear-gradient(272deg, #b52217 0%, #da291c 100%);
+      box-shadow:
+        0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5),
+        3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset,
+        0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+      color: #fff;
+      text-align: center;
+      font-family: AMX;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      text-decoration: none;
+      display: block;
+      width: fit-content;
+    }
+  }
+}
+
+section.contetnVideoFull {
+  h2 {
+    color: #000;
+    text-align: center;
+    font-family: AMX;
+    font-size: 44px;
+    font-weight: 800;
+    line-height: normal;
+    img {
+      display: inline-block;
+      position: relative;
+      top: 7px;
+      width: 190px;
+    }
+  }
+}

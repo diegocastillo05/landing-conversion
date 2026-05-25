@@ -1,0 +1,985 @@
+@font-face {
+  font-family: "AMX";
+  src: url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.eot?") format("eot"), url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.woff2") format("woff2"), url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.woff") format("woff"), url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.ttf") format("truetype"), url("  https://www.claro.com.pe/assets/havas/general/fonts/AMXClaro-Brands.svg#AMX") format("svg");
+}
+@font-face {
+  font-family: "AMX Regular";
+  src: url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.eot?") format("eot"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.woff2") format("woff2"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.woff") format("woff"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.ttf") format("truetype"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Regular.svg#AMX-Regular") format("svg");
+  font-display: swap;
+}
+@font-face {
+  font-family: "AMX Medium";
+  src: url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.eot?") format("eot"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.woff2") format("woff2"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.woff") format("woff"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.ttf") format("truetype"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Medium.svg#AMX-Medium") format("svg");
+  font-display: swap;
+}
+@font-face {
+  font-family: "AMX";
+  src: url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.eot?") format("eot"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.woff2") format("woff2"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.woff") format("woff"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.ttf") format("truetype"), url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Bold.svg#AMX-Bold") format("svg");
+  font-display: swap;
+}
+@font-face {
+  font-family: "AMX Black";
+  src: url("https://www.claro.com.pe/assets/havas/general/fonts/AMX-Black.ttf") format("truetype");
+  font-display: swap;
+}
+* {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+#loom-companion-mv3 {
+  display: none;
+}
+
+.container {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media only screen and (min-width: 1500px) {
+  .container {
+    max-width: 1440px;
+  }
+}
+section {
+  padding: 50px 0;
+}
+
+body.scrollhidden {
+  overflow: hidden;
+  position: relative;
+}
+body.scrollhidden::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  background-color: #888888;
+  mix-blend-mode: multiply;
+}
+
+body {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(50%, #fff0c2), to(#ffe493));
+  background: linear-gradient(180deg, #fff0c2 50%, #ffe493 100%);
+}
+
+.main {
+  border-radius: 0 0 100px 100px;
+  background: var(--1, linear-gradient(180deg, #f00 0%, #690000 125.85%));
+}
+
+section {
+  background-color: transparent;
+}
+
+section.hero {
+  height: 738px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 0 100px 100px;
+}
+section.hero .fondo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+section.hero .fondo img {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  min-height: 100%;
+  min-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+section.hero .container h1 {
+  display: none;
+}
+
+section.simulador {
+  padding: 76px 0 100px 0;
+}
+section.simulador .content {
+  border-radius: 51px;
+  background: #fff;
+  padding: 50px 50px 60px 50px;
+  position: relative;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+section.simulador .content h2 {
+  color: #333;
+  text-align: center;
+  font-family: "AMX Regular";
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 117%;
+}
+section.simulador .content h2 span {
+  color: #f00;
+  font-family: AMX;
+  font-size: 28px;
+  font-weight: 800;
+}
+section.simulador .content h2 b {
+  font-family: "AMX Regular";
+  color: #f00;
+}
+section.simulador .content .cards {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  gap: 24px;
+  margin-top: 26px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+section.simulador .content .cards .card {
+  border-radius: 25px;
+  background: var(--Gray-6, #f2f2f2);
+  max-width: 488px;
+  width: 100%;
+  padding: 30px 40px;
+}
+section.simulador .content .cards .card p {
+  color: #000;
+  text-align: center;
+  font-family: "AMX Medium";
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+section.simulador .content .cards .card p span {
+  color: #f00;
+  font-family: AMX;
+  font-size: 25px;
+  font-weight: 700;
+}
+section.simulador .content .cards .card .checkRadio {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 22px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 20px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+section.simulador .content .cards .card .checkRadio .div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 15px;
+  border-radius: 35px;
+  border: 1px solid #5f6368;
+  -webkit-box-shadow: 0 0 20.185px 0 rgba(210, 210, 210, 0.5);
+          box-shadow: 0 0 20.185px 0 rgba(210, 210, 210, 0.5);
+  max-width: 134px;
+  height: 40px;
+  width: 100%;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  cursor: pointer;
+}
+section.simulador .content button {
+  border-radius: 80px;
+  background: linear-gradient(272deg, #7c7c7c 0%, #91979e 100%);
+  -webkit-box-shadow: 0 3.417px 10.252px 0 rgba(64, 64, 64, 0.5), 3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset, 0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+          box-shadow: 0 3.417px 10.252px 0 rgba(64, 64, 64, 0.5), 3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset, 0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+  border: none;
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  display: block;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto;
+  margin-top: 45px;
+  padding: 12px 40px;
+}
+section.simulador .content button.active {
+  background: linear-gradient(272deg, #b52217 0%, #da291c 100%);
+  -webkit-box-shadow: 0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5), 3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset, 0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+          box-shadow: 0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5), 3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset, 0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+}
+section.simulador .content .laptop {
+  position: absolute;
+  width: 280px;
+  bottom: 12px;
+  left: -186px;
+}
+section.simulador .content .celular {
+  position: absolute;
+  width: 213px;
+  bottom: -83px;
+  right: -143px;
+}
+
+section.beneficios h2 {
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 44px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+section.beneficios h2 img {
+  display: inline-block;
+}
+section.beneficios .contentCards {
+  margin-top: 60px;
+}
+section.beneficios .contentCards .card {
+  border-radius: 33px;
+  overflow: hidden;
+  position: relative;
+  padding: 19px 19px 25px 19px;
+  height: 490px;
+  margin: 0 11px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: end;
+}
+section.beneficios .contentCards .card img.fondo {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  min-height: 100%;
+  min-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+section.beneficios .contentCards .card .info {
+  border-radius: 33px;
+  background: #fff0c2;
+  position: relative;
+  z-index: 2;
+  padding: 80px 30px 25px 30px;
+  min-height: 261px;
+}
+section.beneficios .contentCards .card .info img {
+  position: absolute;
+  top: -70px;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+          transform: translateX(-50%);
+  -webkit-filter: drop-shadow(-8px 4px 16.9px rgba(0, 0, 0, 0.25));
+          filter: drop-shadow(-8px 4px 16.9px rgba(0, 0, 0, 0.25));
+}
+section.beneficios .contentCards .card .info p {
+  color: #000;
+  font-family: AMX;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: normal;
+}
+section.beneficios .contentCards .card .info span {
+  display: block;
+  color: #000;
+  font-family: "AMX Medium";
+  font-size: 17px;
+  font-weight: 500;
+  line-height: normal;
+  margin-top: 5px;
+}
+section.beneficios .contentCards .card a {
+  border-radius: 80px;
+  background: linear-gradient(272deg, #b52217 0%, #da291c 100%);
+  -webkit-box-shadow: 0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5), 3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset, 0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+          box-shadow: 0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5), 3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset, 0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+  padding: 12px 40px;
+  border: none;
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  display: block;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+section.loBueno h2 {
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 44px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+section.loBueno h2 img {
+  display: inline-block;
+}
+section.loBueno .title p {
+  margin-top: 20px;
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+section.loBueno .contentCards2 {
+  margin-top: 15px;
+}
+section.loBueno .contentCards2 .card {
+  margin: 0 26px;
+  position: relative;
+  height: auto;
+  padding-bottom: 58px;
+}
+section.loBueno .contentCards2 .card img {
+  width: 100%;
+}
+section.loBueno .contentCards2 .card .info {
+  border-radius: 30px;
+  background: #fff;
+  padding: 28px 35px;
+  min-height: 176px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+section.loBueno .contentCards2 .card .info p {
+  color: #333;
+  font-family: AMX;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: normal;
+  text-align: center;
+  margin-bottom: 15px;
+}
+section.loBueno .contentCards2 .card .info p b {
+  color: #f00;
+}
+section.loBueno .contentCards2 .card .info p img {
+  display: inline-block;
+  width: auto;
+}
+section.loBueno .contentCards2 .card .info img.oferta {
+  width: 80%;
+  margin: 0 auto;
+}
+section.loBueno .contentCards2 .card .lista {
+  margin-top: 30px;
+  padding: 0 30px;
+}
+section.loBueno .contentCards2 .card .lista span {
+  color: #fff;
+  font-family: AMX;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: normal;
+  display: block;
+  margin-bottom: 12px;
+}
+section.loBueno .contentCards2 .card .lista li {
+  color: #fff;
+  font-family: "AMX Medium";
+  font-size: 15px;
+  font-weight: 500;
+  line-height: normal;
+  padding: 14px 0;
+  border-bottom: 1px solid #d9d9d9;
+  padding-left: 16px;
+  position: relative;
+}
+section.loBueno .contentCards2 .card .lista li::before {
+  content: "";
+  background: url(assets/check.svg) no-repeat;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  width: 12px;
+  height: 11px;
+  position: absolute;
+  left: 0;
+  top: 17px;
+}
+section.loBueno .contentCards2 .card .lista li:first-child {
+  padding-top: 0;
+}
+section.loBueno .contentCards2 .card .lista li:first-child::before {
+  top: 2px;
+}
+section.loBueno .contentCards2 .card a {
+  color: #f00;
+  text-align: center;
+  font-family: AMX;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  border-radius: 80px;
+  border: 1px solid #e4e4e4;
+  background: #fff;
+  padding: 10px 36px;
+  display: block;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  text-decoration: none;
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+          transform: translateX(-50%);
+  white-space: nowrap;
+}
+section.loBueno .contentCards2 .card:nth-child(3) .info p {
+  font-size: 24px;
+  margin-bottom: 0;
+}
+section.loBueno .contentCards2 .slick-track {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+section.experiencia {
+  padding-bottom: 10px;
+}
+section.experiencia h2 {
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 44px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+  position: relative;
+  z-index: 2;
+}
+section.experiencia img.full {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin: 0 auto;
+  position: relative;
+  top: -41px;
+}
+section.experiencia .content {
+  border-radius: 40px;
+  background: #f00;
+  padding: 40px;
+  position: relative;
+  top: -41px;
+}
+section.experiencia .content p.title {
+  color: #fff;
+  font-family: AMX;
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-align: center;
+}
+section.experiencia .content p.title img {
+  display: inline-block;
+  position: relative;
+  top: 7px;
+}
+section.experiencia .content .contentCards3 {
+  margin-top: 30px;
+  padding-bottom: 43px;
+}
+section.experiencia .content .contentCards3 .card {
+  border-radius: 24px;
+  background: #fff;
+  -webkit-box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.3) inset;
+          box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.3) inset;
+  padding: 12px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 8px;
+  margin: 0 10px;
+}
+section.experiencia .content .contentCards3 .card .part1 {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  width: 192px;
+  height: 173px;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+}
+section.experiencia .content .contentCards3 .card .part1 img {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  min-height: 100%;
+  min-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+section.experiencia .content .contentCards3 .card .part2 {
+  padding: 0 12px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+section.experiencia .content .contentCards3 .card .part2 h3 {
+  color: #000;
+  font-family: AMX;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+section.experiencia .content .contentCards3 .card .part2 span {
+  display: block;
+  color: #000;
+  font-family: "AMX Regular";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 7px;
+}
+section.experiencia .content .contentCards3 .slick-dots {
+  bottom: 0;
+}
+section.experiencia .content .contentCards3 .slick-dots li {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 6px;
+}
+section.experiencia .content .contentCards3 .slick-dots li button {
+  width: 100%;
+  height: 100%;
+  background-color: #830202;
+}
+section.experiencia .content .contentCards3 .slick-dots li button::before {
+  content: none;
+}
+section.experiencia .content .contentCards3 .slick-dots li.slick-active button {
+  background-color: #fff;
+}
+section.experiencia .content a {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: normal;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-decoration: none;
+  margin: 0 auto;
+  display: block;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  gap: 10px;
+}
+
+section.masBeneficios .container {
+  max-width: 1438px;
+  position: relative;
+}
+section.masBeneficios .title {
+  height: 275px;
+  position: absolute;
+  top: 0;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[4];
+  grid-template-columns: repeat(4, 1fr);
+  left: 0;
+  padding: 0 20px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+section.masBeneficios .title h2 {
+  color: #fff;
+  font-family: AMX;
+  font-size: 45px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 112%;
+  max-width: 85%;
+}
+section.masBeneficios .contentCards4 {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 26px 1fr 26px 1fr 26px 1fr;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-column-gap: 26px;
+     -moz-column-gap: 26px;
+          column-gap: 26px;
+  row-gap: 29px;
+}
+section.masBeneficios .contentCards4 .card {
+  position: relative;
+  height: 275px;
+  padding: 35px;
+  border-radius: 30px;
+}
+section.masBeneficios .contentCards4 .card .logo {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 30px;
+}
+section.masBeneficios .contentCards4 .card .fondo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 30px;
+}
+section.masBeneficios .contentCards4 .card .fondo img {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  min-height: 100%;
+  min-width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+section.masBeneficios .contentCards4 .card p {
+  position: relative;
+  z-index: 2;
+  color: #000;
+  font-family: "AMX Regular";
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 25px;
+  max-width: 73%;
+}
+section.masBeneficios .contentCards4 .card p b {
+  font-family: AMX;
+}
+section.masBeneficios .contentCards4 .card a {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  margin-top: 20px;
+  border-radius: 80px;
+  background: linear-gradient(272deg, #b52217 0%, #da291c 100%);
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: normal;
+  padding: 10px 28px;
+  text-decoration: none;
+}
+section.masBeneficios .contentCards4 .card .decoracion {
+  position: absolute;
+  z-index: 2;
+  bottom: -1px;
+  right: -23px;
+}
+section.masBeneficios .contentCards4 .card.whatsapp {
+  background-color: #fff0c2;
+}
+section.masBeneficios .contentCards4 .card.whatsapp h3 {
+  position: relative;
+  text-align: end;
+  z-index: 2;
+  color: #000;
+  font-family: AMX;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: normal;
+  padding-top: 5px;
+  margin-bottom: 20px;
+}
+section.masBeneficios .contentCards4 .card.whatsapp h3 span {
+  color: #02a241;
+  font-size: 35px;
+}
+section.masBeneficios .contentCards4 .card.whatsapp .logo {
+  position: absolute;
+  top: -10px;
+  left: 23px;
+  z-index: 2;
+}
+section.masBeneficios .contentCards4 .card.whatsapp .decoracion {
+  bottom: 18px;
+  right: 24px;
+}
+section.masBeneficios .contentCards4 .card.claroVideo {
+  background-color: #fff0c2;
+}
+section.masBeneficios .contentCards4 .card.claroVideo .decoracion {
+  bottom: 26px;
+  right: 32px;
+}
+section.masBeneficios .contentCards4 .card.universal p {
+  padding-top: 90px;
+  color: #fff;
+}
+
+section.fullClaro h2 {
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: normal;
+}
+section.fullClaro h2 img {
+  display: inline-block;
+}
+section.fullClaro .contentCards4 {
+  max-width: 1013px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 70px;
+  margin-bottom: 50px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 11px;
+  position: relative;
+}
+section.fullClaro .contentCards4 svg.mas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  z-index: 2;
+}
+section.fullClaro .contentCards4 .card {
+  padding: 60px 85px 30px 85px;
+  position: relative;
+  border-radius: 30px;
+  width: 50%;
+}
+section.fullClaro .contentCards4 .card p {
+  color: #f00;
+  text-align: center;
+  font-family: "AMX Regular";
+  font-size: 35px;
+  font-weight: 400;
+  line-height: normal;
+  padding-bottom: 20px;
+  border-bottom: 1.12px solid #f00;
+}
+section.fullClaro .contentCards4 .card p b {
+  font-family: AMX;
+  font-weight: 800;
+  font-style: italic;
+}
+section.fullClaro .contentCards4 .card span {
+  margin-top: 12px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  font-family: "AMX Medium";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+section.fullClaro .contentCards4 .card.one {
+  background-color: #fff0c2;
+}
+section.fullClaro .contentCards4 .card.two {
+  background-color: #f00;
+}
+section.fullClaro .contentCards4 .card.two p {
+  border-bottom: 1.12px solid #fff;
+  color: #fff;
+}
+section.fullClaro .contentCards4 .card.two span {
+  color: #fff;
+}
+section.fullClaro a.btn1 {
+  padding: 12px 40px;
+  border-radius: 80px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-decoration: none;
+  display: block;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto;
+}
+section.fullClaro .contentDiv {
+  max-width: 1087px;
+  margin: 0 auto;
+  position: relative;
+}
+section.fullClaro .full {
+  position: absolute;
+  right: 0;
+  bottom: 166px;
+}
+section.fullClaro .contentBanner {
+  border-radius: 40px;
+  background: #fff;
+  -webkit-box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.25);
+          box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.25);
+  margin-top: 264px;
+  padding: 55px 70px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: end;
+  position: relative;
+}
+section.fullClaro .contentBanner .content {
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+section.fullClaro .contentBanner .persona {
+  position: absolute;
+  left: -123px;
+  bottom: 0px;
+}
+section.fullClaro .contentBanner .unete {
+  position: absolute;
+  top: -74px;
+  right: -60px;
+}
+section.fullClaro .contentBanner h2 {
+  color: #000;
+  font-family: AMX;
+  font-size: 44px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+  text-align: start;
+}
+section.fullClaro .contentBanner h2 img {
+  display: inline-block;
+  width: 190px;
+  position: relative;
+  top: 7px;
+}
+section.fullClaro .contentBanner a.btn2 {
+  margin-top: 20px;
+  padding: 12px 40px;
+  border-radius: 40px;
+  background: linear-gradient(272deg, #b52217 0%, #da291c 100%);
+  -webkit-box-shadow: 0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5), 3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset, 0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+          box-shadow: 0 3.417px 10.252px 0 rgba(131, 23, 15, 0.5), 3.417px 3.417px 11.96px 0 rgba(255, 255, 255, 0.4) inset, 0 -3.417px 8.543px 0 rgba(45, 45, 45, 0.6) inset;
+  color: #fff;
+  text-align: center;
+  font-family: AMX;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-decoration: none;
+  display: block;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+section.contetnVideoFull h2 {
+  color: #000;
+  text-align: center;
+  font-family: AMX;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: normal;
+}
+section.contetnVideoFull h2 img {
+  display: inline-block;
+  position: relative;
+  top: 7px;
+  width: 190px;
+}
